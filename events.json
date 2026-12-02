@@ -11,15 +11,45 @@
     "venue": "HANASPACE 花漾展演空間",
     "doors": "午場 13:00 開演／晚場 17:00 開演",
     "prices": "SVIP NT$3,880／VIP NT$3,280／一般票 NT$2,280／身障席 NT$1,280",
-    "benefits": ["SVIP：一對一 TO 簽紀念明信片、紀念手環與海報", "VIP：親手遞交簽名明信片、紀念手環", "一般票：紀念明信片"],
-    "program": ["粉絲提問 Q&A", "誰是志崎王？問答遊戲", "歌唱演出", "全場合照"],
+    "benefits": [
+      "SVIP：一對一 TO 簽紀念明信片、紀念手環與海報",
+      "VIP：親手遞交簽名明信片、紀念手環",
+      "一般票：紀念明信片"
+    ],
+    "program": [
+      "粉絲提問 Q&A",
+      "誰是志崎王？問答遊戲",
+      "歌唱演出",
+      "全場合照"
+    ],
     "programNote": "依參加者紀錄整理；紀錄未明確標示場次，另一場的內容可能不同。",
     "source": "https://www.eventernote.com/events/478925",
     "cover": "https://eventernote.s3.amazonaws.com/images/events/478925.jpg",
     "credit": "原訂 7/12 宣傳圖；活動延期至 10/11（圖片：Eventernote）",
     "setlistKind": "Live",
-    "setlist": ["Tears Aflame", "Neo-Aspect", "La Luna"],
-    "setlistSessions": [{"label":"午場","songs":["Tears Aflame","Neo-Aspect","La Luna"]},{"label":"晚場","songs":["Tears Aflame","Neo-Aspect","Once Again"]}],
+    "setlist": [
+      "Tears Aflame",
+      "Neo-Aspect",
+      "La Luna"
+    ],
+    "setlistSessions": [
+      {
+        "label": "午場",
+        "songs": [
+          "Tears Aflame",
+          "Neo-Aspect",
+          "La Luna"
+        ]
+      },
+      {
+        "label": "晚場",
+        "songs": [
+          "Tears Aflame",
+          "Neo-Aspect",
+          "Once Again"
+        ]
+      }
+    ],
     "setlistNote": "依粉絲現場紀錄及歌迷提供的晚場資訊整理；曲目與場次尚未經官方確認。",
     "setlistSource": "https://blog.tachiba.com.tw/shizaki-kanon-taipei-2026/",
     "posts": [
@@ -40,13 +70,27 @@
     "venue": "WESTAR（台北市萬華區漢中街 116 號 8 樓）",
     "doors": "午場 14:00 入場・14:30 開演／晚場 17:30 入場・18:00 開演",
     "prices": "VIP NT$3,400／一般票 NT$1,800",
-    "benefits": ["VIP：物販優先入場、特典手渡會資格、親筆簽名板與特製票券", "一般票：特製票券"],
-    "program": ["粉絲提問 Q&A", "紡木吏佐訪問觀眾", "珍珠奶茶試飲", "台灣伴手禮體驗", "Mini Live（演唱兩首，曲目待確認）", "全場合照", "特典手渡會"],
+    "benefits": [
+      "VIP：物販優先入場、特典手渡會資格、親筆簽名板與特製票券",
+      "一般票：特製票券"
+    ],
+    "program": [
+      "粉絲提問 Q&A",
+      "紡木吏佐訪問觀眾",
+      "珍珠奶茶試飲",
+      "台灣伴手禮體驗",
+      "Mini Live（演唱兩首，曲目待確認）",
+      "全場合照",
+      "特典手渡會"
+    ],
     "programNote": "依粉絲現場紀錄整理；特典手渡會依票種參加。",
     "source": "https://resonance-works.kktix.cc/events/tsumugirisa2",
     "cover": "https://pbs.twimg.com/media/HOYMsa0a4AA_FXd.jpg",
     "credit": "鳴音合創／X 活動公告",
-    "posts": ["https://x.com/risa_tsumugi/status/2111456275049648141"]
+    "posts": [
+      "https://x.com/risa_tsumugi/status/2111456275049648141"
+    ],
+    "fallbackCover": "https://assets.kktix.io/upload_images/553652/%E7%B4%A1%E6%9C%A8%E5%90%8F%E4%BD%90_KKTIX_original.jpg"
   },
   {
     "year": 2026,
@@ -105,28 +149,75 @@
     "venue": "MOONDOG（台北微風廣場 9 樓）",
     "doors": "午場 12:00 入場・13:00 開演／晚場 17:00 入場・18:00 開演",
     "prices": "SVIP NT$3,980／VIP NT$3,280／一般票 NT$2,280",
-    "benefits": ["SVIP：指定席、限定曲、親遞簽名明信片；午場私物簽名／晚場雙人合照", "VIP：指定席、限定曲、親遞簽名明信片", "一般票：指定席、散場歡送活動"],
-    "program": ["小提琴現場演奏", "粉絲默契挑戰", "黑白切遊戲", "粉絲提問與 Ayasa 反問", "粉絲許願環節", "SVIP／VIP 限定曲目", "票種特典活動"],
+    "benefits": [
+      "SVIP：指定席、限定曲、親遞簽名明信片；午場私物簽名／晚場雙人合照",
+      "VIP：指定席、限定曲、親遞簽名明信片",
+      "一般票：指定席、散場歡送活動"
+    ],
+    "program": [
+      "小提琴現場演奏",
+      "粉絲默契挑戰",
+      "黑白切遊戲",
+      "粉絲提問與 Ayasa 反問",
+      "粉絲許願環節",
+      "SVIP／VIP 限定曲目",
+      "票種特典活動"
+    ],
     "programNote": "午、晚場環節相同，依粉絲現場紀錄與活動資訊整理；特典依票種而定。午場許願加碼以電音蝌蚪演奏。",
     "setlistSummary": "查看午場與晚場歌單",
     "setlistSessions": [
-      {"label":"午場 Main Set","songs":["Carnival of the Fairies ②", "千本櫻", "告白之夜"]},
-      {"label":"加點","prefix":"EX","songs":["Daylight 副歌（歐他媽痛版本）"]},
-      {"label":"午場 VIP 限定","prefix":"VIP","songs":["殘酷天使的行動綱領", "UNSTOPPABLE"]},
-      {"label":"晚場 Main Set","songs":["Carnival of the Fairies ②", "only my railgun", "告白の夜"]},
-      {"label":"晚場 VIP 限定","prefix":"VIP","songs":["殘酷天使的行動綱領", "誓いのWingbeat"]}
+      {
+        "label": "午場 Main Set",
+        "songs": [
+          "Carnival of the Fairies ②",
+          "千本櫻",
+          "告白之夜"
+        ]
+      },
+      {
+        "label": "加點",
+        "prefix": "EX",
+        "songs": [
+          "Daylight 副歌（歐他媽痛版本）"
+        ]
+      },
+      {
+        "label": "午場 VIP 限定",
+        "prefix": "VIP",
+        "songs": [
+          "殘酷天使的行動綱領",
+          "UNSTOPPABLE"
+        ]
+      },
+      {
+        "label": "晚場 Main Set",
+        "songs": [
+          "Carnival of the Fairies ②",
+          "only my railgun",
+          "告白の夜"
+        ]
+      },
+      {
+        "label": "晚場 VIP 限定",
+        "prefix": "VIP",
+        "songs": [
+          "殘酷天使的行動綱領",
+          "誓いのWingbeat"
+        ]
+      }
     ],
     "setlistNote": "依歌迷提供的現場紀錄整理；曲目與順序未經官方確認。",
     "source": "https://ayasa-official.com/contents/1102900",
-    "cover": "ayasa-fan-cover.svg",
-    "credit": "粉絲製作封面 · 非官方",
+    "cover": "https://ayasa-official.com/s3/skiyaki/uploads/ckeditor/pictures/870944/content_736.png",
+    "credit": "Ayasa 官方活動公告",
     "posts": [
       "https://x.com/AyAsA_violin/status/2116352426454421779",
       "https://x.com/AyAsA_violin/status/2116730695188205857",
       "https://x.com/AyAsA_violin/status/2116879455146930621",
       "https://x.com/AyAsA_violin/status/2116916870259572905",
       "https://x.com/AyAsA_violin/status/2117037040768635390"
-    ]
+    ],
+    "fallbackCover": "ayasa-fan-cover.svg"
   },
   {
     "year": 2026,
@@ -140,8 +231,19 @@
     "venue": "Clapper Studio（三創生活園區 5 樓）",
     "doors": "上午場 12:30 入場・13:00 開演／下午場 17:30 入場・18:00 開演",
     "prices": "VIP NT$3,480／一般票 NT$2,280",
-    "benefits": ["VIP：工藤晴香親手遞交親筆簽名 VIP PASS 一張、歡送會", "一般票：工作人員遞交紀念明信片一張、歡送會"],
-    "program": ["粉絲提問 Q&A（兩場）", "瑪利歐賽車（上午場）", "節奏天國（晚場）", "畫畫猜題（兩場）", "一句話演技挑戰（兩場）", "歡送會及票種特典（兩場）", "限量加購拍立得"],
+    "benefits": [
+      "VIP：工藤晴香親手遞交親筆簽名 VIP PASS 一張、歡送會",
+      "一般票：工作人員遞交紀念明信片一張、歡送會"
+    ],
+    "program": [
+      "粉絲提問 Q&A（兩場）",
+      "瑪利歐賽車（上午場）",
+      "節奏天國（晚場）",
+      "畫畫猜題（兩場）",
+      "一句話演技挑戰（兩場）",
+      "歡送會及票種特典（兩場）",
+      "限量加購拍立得"
+    ],
     "programNote": "活動環節依參加者分享整理；兩場遊戲內容不同，其餘環節相同。拍立得加購價格及數量未列出，是否有演唱尚未確認。",
     "source": "https://atc-twn.kktix.cc/events/jrsfe",
     "cover": "https://assets.kktix.io/organization_resource_files/32182/79565/0814%E5%B7%A5%E8%97%A4%E6%99%B4%E9%A6%99%E4%B8%BB%E8%A6%96%E8%A6%BA%E6%B5%B7%E5%A0%B1-new_%E5%B7%A5%E4%BD%9C%E5%8D%80%E5%9F%9F_1_%E8%A4%87%E6%9C%AC_20.jpg",
